@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35989431/README.md)## Merhaba, ben Onur
+Merhaba, ben Onur
 
 **Gömülü yazılım ve güç elektroniği mühendisiyim.** STM32 ve Cypress PSoC üzerinde C/C++ ile seri üretime giden indüksiyon ocağı firmware'leri yazıyor, kartlarını Altium'da kendim tasarlıyorum.
 
