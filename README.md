@@ -7,7 +7,7 @@
 - 4 hakemli yayın · 5 patent çalışması, 2'si tescilli (2'si firmware algoritması: NTC tanıma ve fan kontrolü)
 - Gömülü yazılım ve güç elektroniği pozisyonlarına açığım
 
-[![Portfolyo](assets/portfolyo.svg)](https://onurgnllu.github.io)
+[![Portfolyo](portfolyo.svg)](https://onurgnllu.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/onurgonullu/)
 [![Gmail](https://img.shields.io/badge/onurgnllu@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:onurgnllu@gmail.com)
 
@@ -28,13 +28,13 @@
 ![PIC](https://img.shields.io/badge/PIC16F-C1272D?style=flat-square)
 ![Arduino](https://img.shields.io/badge/AVR%20%2F%20Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 ![ESP8266](https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![FPGA](assets/fpga.svg)
+![FPGA](fpga.svg)
 
 **Donanım ve simülasyon**
 ![Altium](https://img.shields.io/badge/Altium_Designer-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white)
 ![LTspice](https://img.shields.io/badge/LTspice-1E5AA8?style=flat-square)
-![PSIM](assets/psim.svg)
-![PSpice](assets/pspice.svg)
+![PSIM](psim.svg)
+![PSpice](pspice.svg)
 ![Proteus](https://img.shields.io/badge/Proteus-1F6FB2?style=flat-square)
 ![MATLAB](https://img.shields.io/badge/MATLAB%20%2F%20Simulink-E16737?style=flat-square&logo=mathworks&logoColor=white)
 
